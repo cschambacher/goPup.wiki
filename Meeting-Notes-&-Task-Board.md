@@ -1,4 +1,5 @@
-# Emojis
+# Task Board
+### Emojis
 ✔️ - Completed!
 ⚠️ - Priority task!
 
@@ -12,3 +13,5 @@
 |           	|   	|       	|       	|           	|           	|
 |           	|   	|       	|       	|           	|           	|
 ---
+
+# Meeting Notes
