@@ -3,7 +3,7 @@
 ⚠️ - Priority task!
 
 ---
-| task name 	| ⚠️ 	| owner         | est. time 	| completed 	| act. time 	|
+| task name 	| ⚠️ 	| owner         | est. time 	| completed 	| actual time 	|
 |-----------	|---	|-------	|-------	|-----------	|-----------	|
 |           	|   	|       	|       	|           	|           	|
 |           	|   	|       	|       	|           	|           	|
