@@ -1,4 +1,4 @@
-| task name 	| ⚠️ 	| owner 	| halp? 	| est. time 	| completed 	| act. time 	|
+| task name 	| ⚠️ 	| owner 	| help me 	| est. time 	| completed 	| act. time 	|
 |-----------	|---	|-------	|-------	|-----------	|-----------	|-----------	|
 |           	|   	|       	|       	|           	|           	|           	|
 |           	|   	|       	|       	|           	|           	|           	|
