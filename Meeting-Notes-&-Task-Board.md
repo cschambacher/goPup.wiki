@@ -12,3 +12,5 @@
 |           	|   	|       	|       	|           	|           	|
 
 # Meeting Notes
+## Jan. 24th
+#### Agenda: Cover usage of task board, meeting formats, etc.
