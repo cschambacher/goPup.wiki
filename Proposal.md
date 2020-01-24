@@ -11,21 +11,21 @@ goPup is primarily built with the MERN stack: MongoDB, Express, React, and Node.
 1. Hosting on Heroku ()
 
 2. Authentication (2 days)
-  * Users can sign up, sign in, log out
-  * Users can't use certain features without logging in (creating spots & bookings)
+  > * Users can sign up, sign in, log out
+  > * Users can't use certain features without logging in (creating spots & bookings)
 
 3. Creating/Save Routes(2 days)
-  * Logged in users can create routes
-  * Users can view a list of routes
+  > * Logged in users can create routes
+  > * Users can view a list of routes
 
 4. Route feeds(2 days)
-  * Logged in users can access a dashboard with their recent walks and friends recent Routes
+  > * Logged in users can access a dashboard with their recent walks and friends recent Routes
 
 5. Routes Stats(2 days)
-  * Logged in users can access a Route stats (ex total distance/time walked per route)
+  > * Logged in users can access a Route stats (ex total distance/time walked per route)
 
 6. Bonus: Friends(3 days)
-  * Users have a public profile of their spots and bookings
+  > * Users have a public profile of their spots and bookings
 
 7. Bonus: Route Comments (3 days)
 
@@ -44,20 +44,20 @@ GraphQl: is used so that the client has greater control over the queries sent to
 Frontend: React and React Native with Redux
 
 ### 2.Technical challenges:
-  * Reading data from MongoDB database and organizing for display
-  * Docker and GraphQL
-  * Implement Routes & Google Maps 
+  > * Reading data from MongoDB database and organizing for display
+  > * Docker and GraphQL
+  > * Implement Routes & Google Maps 
 
 ## 5.Group Members & Work Breakdown
 Deborah Lee, Corina Schambacher and Jesse Warren
 ### Work Breakdown
 1. First weekend: Authentication
-  * Authentication Backend: Jesse, Deb and Corina
-  * Authentication FrontEnd: Corina, Deb and Jesse
+  > * Authentication Backend: Jesse, Deb and Corina
+  > * Authentication FrontEnd: Corina, Deb and Jesse
 2. Backend
-  * Backend: Jesse, Deb and Corina
+  > * Backend: Jesse, Deb and Corina
 3. Frontend
-  * Routes(dog walks) Frontend: Jesse, Deb and Corina
+  > * Routes(dog walks) Frontend: Jesse, Deb and Corina
 
 
 
