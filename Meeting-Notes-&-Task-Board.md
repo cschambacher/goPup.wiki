@@ -37,4 +37,4 @@
 
 # Meeting Notes
 #### Jan. 24th EOD - Agenda [15 mins]: Cover usage of task board, meeting formats, etc.
-#### Jan. 27th SOD - Agenda [ 1 hour]: Review weekend code, brainstorm route feature, create tasks for the day
+#### Jan. 27th SOD - Agenda [ 1 hour]: Review weekend, brainstorm Routes feature, create day's tasks
