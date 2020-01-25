@@ -5,9 +5,8 @@
 | task name 	                | ⚠️ 	| owner(s)      | est. time 	| completed 	| actual time 	|
 |-----------	                |---	|-------	|-------	|-----------	|-----------	|
 | userType validation    	|   	| Jesse      	| 15 mins      	| ✔️         	| 5 mins        |
-| front-end session cache     	| ⚠️	| Corina      	|       	|           	|           	|
 | front-end style, sessions     |   	| Jesse      	| 2 hours      	|           	|           	|
-| secretOrPrivateKey GraphiQL 	|   	| Deb/Corina   	|       	|           	|           	|
+| secretOrPrivateKey GraphiQL 	| ⚠️ 	| Deb/Corina   	|       	|           	|           	|
 | push Deb's local              |   	| Deb      	| 5 mins      	|           	|           	|
 | compare/merge masters         |   	| Jesse      	| 5 mins      	|           	|           	|
 |                         	|   	|       	|       	|           	|           	|
