@@ -7,7 +7,7 @@
 | userType validation    	|   	| Jesse      	| 15 mins      	| ✔️         	| 5 mins        |
 | front-end session cache     	| ⚠️	| Corina      	|       	|           	|           	|
 | front-end style, sessions     |   	| Jesse      	| 2 hours      	|           	|           	|
-|                         	|   	|       	|       	|           	|           	|
+| secretOrPrivateKey GraphiQL 	|   	| Deb/Corina   	|       	|           	|           	|
 |                            	|   	|       	|       	|           	|           	|
 |                          	|   	|       	|       	|           	|           	|
 |                         	|   	|       	|       	|           	|           	|
