@@ -47,13 +47,28 @@ Frontend: React and React Native with Redux
 ## 5. Group Members & Work Breakdown
 Deborah Lee, Corina Schambacher and Jesse Warren
 ### Work Breakdown
-Jan 25th, Saturday - Front-end authentication [Corina and Jesse]  
-Jan 26th, Sunday - Finish front-end authentication and plan Routes feature [Deb and Jesse]  
-Jan 27th, Monday - Plan and start building the "create a route" feature [all]  
-Jan 28th, Tuesday - Continue building the "create a route" feature [all]  
-Jan 29th, Wednesday - Final touches "create a route" feature [Jesse], Route feed feature front-end [Deb], Route feed feature back-end [Corina]  
-Jan 30th, Thursday - Overview [all] and finalization of Route feed feature [Deb], Route stats feature back-end [Jesse], Route stats feature front-end [Corina]  
-Jan 31st, Friday - Overview [all] and finalization of Route stats feature [all], review of bonuses [all]  
-
-
-
+Jan 25th, Saturday -  
+Front-end authentication [Corina and Jesse]  
+  
+Jan 26th, Sunday -  
+Finish front-end authentication and plan Routes feature [Deb and Jesse]  
+  
+Jan 27th, Monday -  
+Plan and start building the "create a route" feature [all]  
+  
+Jan 28th, Tuesday -  
+Continue building the "create a route" feature [all]  
+  
+Jan 29th, Wednesday -  
+Final touches "create a route" feature [Jesse],  
+Route feed feature front-end [Deb],  
+Route feed feature back-end [Corina]  
+  
+Jan 30th, Thursday -  
+Overview [all] and finalization of Route feed feature [Deb],  
+Route stats feature back-end [Jesse],  
+Route stats feature front-end [Corina]  
+  
+Jan 31st, Friday -  
+Overview [all] and finalization of Route stats feature [all],  
+review of bonuses [all]  
