@@ -2,7 +2,7 @@
 ✔️ - Completed!  
 ⚠️ - Priority task!
 
-| task name 	                | ⚠️ 	| owner         | est. time 	| completed 	| actual time 	|
+| task name 	                | ⚠️ 	| owner(s)      | est. time 	| completed 	| actual time 	|
 |-----------	                |---	|-------	|-------	|-----------	|-----------	|
 | userType validation    	|   	|       	|       	|           	|           	|
 |                        	|  	|       	|       	|           	|           	|
