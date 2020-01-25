@@ -5,7 +5,7 @@
 | task name 	                | ⚠️ 	| owner         | est. time 	| completed 	| actual time 	|
 |-----------	                |---	|-------	|-------	|-----------	|-----------	|
 | userType validation    	|   	|       	|       	|           	|           	|
-| user session retainment   	| ⚠️ 	|       	|       	|           	|           	|
+|                        	|  	|       	|       	|           	|           	|
 |                           	|   	|       	|       	|           	|           	|
 |                         	|   	|       	|       	|           	|           	|
 |                            	|   	|       	|       	|           	|           	|
