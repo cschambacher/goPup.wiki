@@ -24,14 +24,10 @@ goPup is primarily built with the MERN stack: MongoDB, Express, React, and Node.
 5. Routes Stats(2 days)
   > * Logged in users can access a Route stats (ex total distance/time walked per route)
 
-6. Bonus: Friends(3 days)
+6. Bonus: Walkers & Booking (3 days)
   > * Users have a public profile of their spots and bookings
 
-7. Bonus: Route Comments (3 days)
-
-8. Bonus: Social Feed (3 days)
-
-9. Production README ()
+7. Production README ()
 
 ## 4.Technologies & Challenges
 
