@@ -6,9 +6,9 @@
 |-----------	                |---	|-------	|-------	|-----------	|-----------	|
 | userType validation    	|   	| Jesse      	| 15 mins      	| ✔️         	| 5 mins        |
 | front-end style, sessions     |   	| Jesse      	| 2 hours      	|           	|           	|
-| secretOrPrivateKey GraphiQL 	| ⚠️ 	| Deb/Corina   	|       	|           	|           	|
-| push Deb's local              |   	| Deb      	| 5 mins      	|           	|           	|
-| compare/merge masters         |   	| Jesse      	| 5 mins      	|           	|           	|
+| secretOrPrivateKey GraphiQL 	| ⚠️ 	| Deb/Corina   	|       	| ✔️         	|           	|
+| push Deb's local              |   	| Deb      	| 5 mins      	| ✔️          	|           	|
+| compare/merge masters         |   	| Jesse      	| 5 mins      	| ✔️         	|           	|
 |                         	|   	|       	|       	|           	|           	|
 |                            	|   	|       	|       	|           	|           	|
 |                          	|   	|       	|       	|           	|           	|
