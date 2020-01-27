@@ -7,12 +7,12 @@
 | userType validation    	|   	| Jesse      	| 15 mins      	| ✔️         	| 5 mins        |
 | front-end style, sessions     |   	| Jesse      	| 2 hours      	| ✔️         	| 3 hours     	|
 | secretOrPrivateKey GraphiQL 	|  	| Deb/Corina   	| 5 mins     	| ✔️         	| 5 mins        |
-| push Deb's local              |   	| Deb      	| 5 mins      	| ✔️          	|           	|
-| compare/merge masters         |   	| Jesse      	| 5 mins      	| ✔️         	|           	| 
-| Docker                   	| ⚠️ 	| Deb/Corina    | 10 weeks    	|           	|           	|
-| Route API choice              |   	|       	|       	|           	|           	|
-|                          	|   	|       	|       	|           	|           	|
-|                         	|   	|       	|       	|           	|           	|
+| push Deb's local              |   	| Deb      	| 5 mins      	| ✔️          	| 5 mins        |
+| compare/merge masters         |   	| Jesse      	| 5 mins      	| ✔️         	| 5 mins        | 
+| Route API choice              |   	| Deb      	| 1 day 	| ✔️         	| 1 day         |
+| Leaftlet route API setup      |   	| Deb      	| 1 day      	|           	|               |
+| Docker/Heroku              	| ⚠️ 	| Deb/Corina    | 3 days   	|           	|           	|
+| Landing/splash page style     |   	| Jesse      	| 4 hours      	|           	|           	|
 |                            	|   	|       	|       	|           	|           	|
 |                          	|   	|       	|       	|           	|           	|
 |                         	|   	|       	|       	|           	|           	|
