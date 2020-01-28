@@ -14,9 +14,10 @@
 | Leaflet map & marker          |   	| Deb      	| 1 day      	| ✔️         	| ~1 day        |
 | Route backend                 |   	| Corina      	| 1 day      	| ✔️         	| ~1 day      	|
 | Landing page body             |       | Jesse         | 3 hours       |           	|               |
-| Leaftlet route API setup      |   	| Deb      	| 2 hours      	| ✔️         	| 1.25 days     |   | Session Error Handling        |       |               |               |               |               |
+| Leaftlet route API setup      |   	| Deb      	| 2 hours      	| ✔️         	| 1.25 days     |   
+| Session Error Handling        |       |               |               |               |               |
 | Docker/Heroku              	| ⚠️ 	| Deb/Corina    | 3 days   	|           	|           	|
-|                         	|   	|       	|       	|           	|           	|
+| Creating New Routes          	|   	| Corina/Deb    | .25 days    	| ✔️         	| .25 days     	|
 |                            	|   	|       	|       	|           	|           	|
 |                          	|   	|       	|       	|           	|           	|
 |                         	|   	|       	|       	|           	|           	|
