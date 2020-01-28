@@ -5,17 +5,17 @@
 | task name 	                | ⚠️ 	| owner(s)      | est. time 	| completed 	| actual time 	|
 |-----------	                |---	|-------	|-------	|-----------	|-----------	|
 | userType validation    	|   	| Jesse      	| 15 mins      	| ✔️         	| 5 mins        |
-| front-end style, sessions     |   	| Jesse      	| 2 hours      	| ✔️         	| 3 hours     	|
+| Front-end style, sessions     |   	| Jesse      	| 2 hours      	| ✔️         	| 3 hours     	|
 | secretOrPrivateKey GraphiQL 	|  	| Deb/Corina   	| 5 mins     	| ✔️         	| 5 mins        |
-| push Deb's local              |   	| Deb      	| 5 mins      	| ✔️          	| 5 mins        |
-| compare/merge masters         |   	| Jesse      	| 5 mins      	| ✔️         	| 5 mins        | 
+| Push Deb's local              |   	| Deb      	| 5 mins      	| ✔️          	| 5 mins        |
+| Compare/merge masters         |   	| Jesse      	| 5 mins      	| ✔️         	| 5 mins        | 
 | Route API choice              |   	| Deb      	| 1 day 	| ✔️         	| 1 day         |
-| landing nav setup             |   	| Jesse      	| 5 hours      	| ✔️         	| 7 hours      	|
-| landing page body             |       | Jesse         | 3 hours       |           	|               |
+| Landing nav setup             |   	| Jesse      	| 5 hours      	| ✔️         	| 7 hours      	|
+| Leaflet map & marker          |   	| Deb      	| 1 day      	| ✔️         	| ~1 day        |
+| Route backend                 |   	| Corina      	| 1 day      	| ✔️         	| ~1 day      	|
+| Landing page body             |       | Jesse         | 3 hours       |           	|               |
 | Leaftlet route API setup      |   	| Deb      	| 2 hours      	|           	|               |
 | Docker/Heroku              	| ⚠️ 	| Deb/Corina    | 3 days   	|           	|           	|
-| Leaflet map & marker          |   	| Deb      	| 1 day      	|           	|           	|
-| Route backend                 |   	| Corina      	| 1 day      	|           	|           	|
 |                         	|   	|       	|       	|           	|           	|
 |                            	|   	|       	|       	|           	|           	|
 |                          	|   	|       	|       	|           	|           	|
