@@ -19,11 +19,12 @@
 | Leaftlet route API setup      |   	| Deb      	| 2 hours      	| ✔️         	| 1.25 days     |   
 | Docker/Heroku              	|  	| Deb/Corina    | 10 weeks  	|           	|           	|
 | Display username on dashboard |   	| Jesse      	| 1 hour     	|           	|           	|
-| Add püps to routes            |   	|       	|       	|           	|           	|
+| Undead the footer links       |   	| Jesse      	| 1 hour     	|           	|           	|
+| User show page (own routes)   |   	| Jesse      	| 6 hours      	|           	|           	|
+| Add püps to routes model      |   	|       	|       	|           	|           	|
 | Add püps++ to routes show     |   	|       	|       	|           	|           	|
 | Session Error Handling        |       |               |               |               |               |
-|                          	|   	|       	|       	|           	|           	|
-|                         	|   	|       	|       	|           	|           	|
+| Route author info routes show |   	|       	|       	|           	|           	|
 |                            	|   	|       	|       	|           	|           	|
 |                          	|   	|       	|       	|           	|           	|
 |                         	|   	|       	|       	|           	|           	|
