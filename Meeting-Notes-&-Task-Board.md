@@ -13,15 +13,15 @@
 | Landing nav setup             |   	| Jesse      	| 5 hours      	| ✔️         	| 7 hours      	|
 | Leaflet map & marker          |   	| Deb      	| 1 day      	| ✔️         	| ~1 day        |
 | Route backend                 |   	| Corina      	| 1 day      	| ✔️         	| ~1 day      	|
-| Landing page body             |       | Jesse         | 3 hours       |           	|               |
-| Leaftlet route API setup      |   	| Deb      	| 2 hours      	| ✔️         	| 1.25 days     |   
-| Session Error Handling        |       |               |               |               |               |
-| Docker/Heroku              	| ⚠️ 	| Deb/Corina    | 3 days   	|           	|           	|
 | Creating New Routes          	|   	| Corina/Deb    | .25 days    	| ✔️         	| .25 days     	|
-|                            	|   	|       	|       	|           	|           	|
-|                          	|   	|       	|       	|           	|           	|
-|                         	|   	|       	|       	|           	|           	|
-|                            	|   	|       	|       	|           	|           	|
+| Recommendations by proximity  |   	| Jesse      	| 3 hours      	| ✔️         	| 2 hours       |
+| Landing page body             |       | Jesse         | 3 hours       | ✔️         	| 6 hours       |
+| Leaftlet route API setup      |   	| Deb      	| 2 hours      	| ✔️         	| 1.25 days     |   
+| Docker/Heroku              	|  	| Deb/Corina    | 10 weeks  	|           	|           	|
+| Display username on dashboard |   	| Jesse      	| 1 hour     	|           	|           	|
+| Add püps to routes            |   	|       	|       	|           	|           	|
+| Add püps++ to routes show     |   	|       	|       	|           	|           	|
+| Session Error Handling        |       |               |               |               |               |
 |                          	|   	|       	|       	|           	|           	|
 |                         	|   	|       	|       	|           	|           	|
 |                            	|   	|       	|       	|           	|           	|
