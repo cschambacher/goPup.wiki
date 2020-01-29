@@ -14,20 +14,17 @@ goPup is primarily built with the MERN stack: MongoDB, Express, React, and Node.
   > * Users can sign up, sign in, log out
   > * Users can't use certain features without logging in (creating spots & bookings)
 
-3. Creating/Save Routes(2 days)
+3. Creating/Save Routes (2 days)
   > * Logged in users can create routes
   > * Users can view a list of routes
 
-4. Route feeds(2 days)
-  > * Logged in users can access a dashboard with their recent walks and friends recent Routes
+4. Route recommendations (2 days)
+  > * Logged in users can access a dashboard and receive recommended routes
 
-5. Routes Stats(2 days)
-  > * Logged in users can access a Route stats (ex total distance/time walked per route)
+5. Routes Stats (2 days)
+  > * Logged in users can view routes stats (distance, author, pups taken, etc.)
 
-6. Bonus: Walkers & Booking (3 days)
-  > * Users have a public profile of their spots and bookings
-
-7. Production README ()
+6. Production README ()
 
 ## 4.Technologies & Challenges
 
