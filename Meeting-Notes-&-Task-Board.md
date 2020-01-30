@@ -24,6 +24,8 @@
 | connect FE/BE newRoute        |   	| Deb/Corina    | 3 hours   	| ✔️         	| 4 hours   	|
 | Add püps to routes model      |   	| Corina      	| 2 hours     	| ✔️          	|           	|
 | Undead the footer links       |   	| Jesse      	| 1 hour     	| ✔️         	| 1 hour        |
+| Adjust route seeding püps #   |   	| Jesse      	| 5 mins      	| ✔️         	| 5 mins        |
+| Route stats page              |   	| Jesse      	| 3 hours      	| ✔️         	| 2 hours     	|
 | Docker/Heroku              	|  	| Deb/Corina    | 10 weeks  	|           	|           	|
 | Figure out current username   |   	| Deb/Corina    |       	|           	|           	|
 | Display username on dashboard |   	| Deb           |       	|           	|           	|
@@ -31,10 +33,9 @@
 | User routes on dashboard      |   	| Corina        |         	|           	|           	|
 | Route distance on show page  	|   	| Corina        |       	|           	|           	|
 | Add püps++ to routes show     |   	| Jesse      	|       	|           	|           	|
-| Adjust route seeding püps #   |   	| Jesse      	|       	|           	|           	|
-| Route stats page              |   	| Jesse      	|       	|           	|           	|
 | Dashboard shows route count   |   	| Jesse      	|       	|           	|           	|
 | Session Error Handling        |       |               |               |               |               |
+| Manually adjust route püps    |   	| Corina        | 25 mins      	|          	|               |
 |                         	|   	|       	|       	|           	|           	|
 |                            	|   	|       	|       	|           	|           	|
 |                          	|   	|       	|       	|           	|           	|
