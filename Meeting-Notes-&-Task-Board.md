@@ -27,9 +27,9 @@
 | Route author info routes show |   	|       	|       	|           	|           	|
 | Add user on Routes model     	|   	| Corina      	|    2 hours   	|  ✔️          	|    2 hours   	|
 | Add routes on User Model      |   	| Corina      	|    2 hours  	|  ✔️          	|    2 hours   	|
-| Fix New Route mutation       	|   	| Corina      	|    1 hour   	|  ✔️         	|    1 hours   |
+| Fix New Route mutation       	|   	| Corina      	|    1 hour   	|  ✔️         	|    1 hours    |
 | Thumbnails and display route 	|   	| Deb/Corina    |    5 hours   	|  ✔️         	|    5 hours   	|
-|                          	|   	|       	|       	|           	|           	|
+| connect FE/BE newRoute        |   	| Deb/Corina    |    3 hours   	|  ✔️         	|    4 hours   	|
 |                         	|   	|       	|       	|           	|           	|
 |                            	|   	|       	|       	|           	|           	|
 |                          	|   	|       	|       	|           	|           	|
