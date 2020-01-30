@@ -17,19 +17,19 @@
 | Recommendations by proximity  |   	| Jesse      	| 3 hours      	| ✔️         	| 2 hours       |
 | Landing page body             |       | Jesse         | 3 hours       | ✔️         	| 6 hours       |
 | Leaftlet route API setup      |   	| Deb      	| 2 hours      	| ✔️         	| 1.25 days     |   
+| Add user on Routes model     	|   	| Corina      	| 2 hours   	| ✔️          	| 2 hours   	|
+| Add routes on User Model      |   	| Corina      	| 2 hours  	| ✔️          	| 2 hours   	|
+| Fix New Route mutation       	|   	| Corina      	| 1 hour   	| ✔️         	| 1 hours       |
+| Thumbnails and display route 	|   	| Deb/Corina    | 5 hours   	| ✔️         	| 5 hours   	|
+| connect FE/BE newRoute        |   	| Deb/Corina    | 3 hours   	| ✔️         	| 4 hours   	|
+| Add püps to routes model      |   	| Corina      	| 2 hours     	| ✔️          	|           	|
 | Docker/Heroku              	|  	| Deb/Corina    | 10 weeks  	|           	|           	|
 | Display username on dashboard |   	| Jesse      	| 1 hour     	|           	|           	|
 | Undead the footer links       |   	| Jesse      	| 1 hour     	|           	|           	|
 | User show page (own routes)   |   	| Jesse      	| 6 hours      	|           	|           	|
-| Add püps to routes model      |   	| Corina      	|  2 hours     	|  ✔️          	|           	|
 | Add püps++ to routes show     |   	|       	|       	|           	|           	|
 | Session Error Handling        |       |               |               |               |               |
 | Route author info routes show |   	|       	|       	|           	|           	|
-| Add user on Routes model     	|   	| Corina      	|    2 hours   	|  ✔️          	|    2 hours   	|
-| Add routes on User Model      |   	| Corina      	|    2 hours  	|  ✔️          	|    2 hours   	|
-| Fix New Route mutation       	|   	| Corina      	|    1 hour   	|  ✔️         	|    1 hours    |
-| Thumbnails and display route 	|   	| Deb/Corina    |    5 hours   	|  ✔️         	|    5 hours   	|
-| connect FE/BE newRoute        |   	| Deb/Corina    |    3 hours   	|  ✔️         	|    4 hours   	|
 |                         	|   	|       	|       	|           	|           	|
 |                            	|   	|       	|       	|           	|           	|
 |                          	|   	|       	|       	|           	|           	|
