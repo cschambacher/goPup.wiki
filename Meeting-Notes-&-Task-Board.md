@@ -31,10 +31,10 @@
 | Add püps++ to routes show     |   	| Jesse/Corina  | 2 hours      	| ✔️         	| 1 hour        |
 | Figure out current username   |   	| Deb/Corina    | 1 day    	| ✔️           	| 1 day    	|
 | Display username on dashboard |   	| Deb/Corina    | 1 min      	| ✔️           	| 1 min     	|
+| User routes on dashboard      |   	| Deb/Jesse     | 3 hours       | ✔️         	| 3 hours    	|
+| Dashboard shows route count   |   	| Jesse      	| 5 min      	| ✔️        	| 5 min         |
 | Docker/Heroku              	|  	| Deb/Corina    | 10 weeks  	|           	|           	|
 | Explore page with filtering   |   	| Deb/Jesse     | 4 hours      	|           	|           	|
-| User routes on dashboard      |   	| Deb           |         	| ✔️         	|           	|
-| Dashboard shows route count   |   	| Jesse      	|       	|          	|           	|
 | Session Error Handling        |       |               |               |               |               |
 |                         	|   	|       	|       	|           	|           	|
 |                            	|   	|       	|       	|           	|           	|
