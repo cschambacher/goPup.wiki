@@ -27,12 +27,12 @@
 | Adjust route seeding püps #   |   	| Jesse      	| 5 mins      	| ✔️         	| 5 mins        |
 | Route stats page              |   	| Jesse      	| 3 hours      	| ✔️         	| 2 hours     	|
 | Route distance on show page  	|   	| Corina/Deb    |       	| ✔️         	|           	|
-| Manually adjust route püps    |   	| Corina        | 25 mins      	| ✔️          	| 30 mins        |
-| Docker/Heroku              	|  	| Deb/Corina    | 10 weeks  	|           	|           	|
-| Add püps++ to routes show     |   	| Jesse/Corina  | 2 hours      	|           	|           	|
-| Explore page with filtering   |   	| Deb/Jesse     | 4 hours      	|           	|           	|
+| Manually adjust route püps    |   	| Corina        | 25 mins      	| ✔️          	| 30 mins       |
+| Add püps++ to routes show     |   	| Jesse/Corina  | 2 hours      	| ✔️         	| 1 hour        |
 | Figure out current username   |   	| Deb/Corina    | 2 hours    	| ✔️           	| 3 hours     	|
 | Display username on dashboard |   	| Deb/Corina    | 1 min      	| ✔️           	| 1 min     	|
+| Docker/Heroku              	|  	| Deb/Corina    | 10 weeks  	|           	|           	|
+| Explore page with filtering   |   	| Deb/Jesse     | 4 hours      	|           	|           	|
 | User routes on dashboard      |   	| Deb           |         	|           	|           	|
 | Dashboard shows route count   |   	| Jesse      	|       	|           	|           	|
 | Session Error Handling        |       |               |               |               |               |
