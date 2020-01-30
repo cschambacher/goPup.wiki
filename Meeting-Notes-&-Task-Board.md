@@ -26,8 +26,8 @@
 | Undead the footer links       |   	| Jesse      	| 1 hour     	| ✔️         	| 1 hour        |
 | Adjust route seeding püps #   |   	| Jesse      	| 5 mins      	| ✔️         	| 5 mins        |
 | Route stats page              |   	| Jesse      	| 3 hours      	| ✔️         	| 2 hours     	|
-| Route distance on show page  	|   	| Corina        |       	| ✔️         	|           	|
-| Manually adjust route püps    |   	| Corina        | 25 mins      	|          	|               |
+| Route distance on show page  	|   	| Corina/Deb    |       	| ✔️         	|           	|
+| Manually adjust route püps    |   	| Corina        | 25 mins      	| ✔️          	| 30 mins        |
 | Docker/Heroku              	|  	| Deb/Corina    | 10 weeks  	|           	|           	|
 | Add püps++ to routes show     |   	| Jesse/Corina  | 2 hours      	|           	|           	|
 | Explore page with filtering   |   	| Deb/Jesse     | 4 hours      	|           	|           	|
