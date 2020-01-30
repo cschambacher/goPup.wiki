@@ -29,7 +29,7 @@
 | Route distance on show page  	|   	| Corina        |       	| ✔️         	|           	|
 | Manually adjust route püps    |   	| Corina        | 25 mins      	|          	|               |
 | Docker/Heroku              	|  	| Deb/Corina    | 10 weeks  	|           	|           	|
-| Add püps++ to routes show     |   	| Jesse      	| 2 hours      	|           	|           	|
+| Add püps++ to routes show     |   	| Jesse/Corina  | 2 hours      	|           	|           	|
 | Explore page with filtering   |   	| Deb/Jesse     | 4 hours      	|           	|           	|
 | Figure out current username   |   	| Deb/Corina    |       	|           	|           	|
 | Display username on dashboard |   	| Deb           |       	|           	|           	|
