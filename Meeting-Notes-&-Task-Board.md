@@ -21,14 +21,14 @@
 | Display username on dashboard |   	| Jesse      	| 1 hour     	|           	|           	|
 | Undead the footer links       |   	| Jesse      	| 1 hour     	|           	|           	|
 | User show page (own routes)   |   	| Jesse      	| 6 hours      	|           	|           	|
-| Add püps to routes model      |   	|       	|       	|           	|           	|
+| Add püps to routes model      |   	| Corina      	|  2 hours     	|  ✔️          	|           	|
 | Add püps++ to routes show     |   	|       	|       	|           	|           	|
 | Session Error Handling        |       |               |               |               |               |
 | Route author info routes show |   	|       	|       	|           	|           	|
-|                            	|   	|       	|       	|           	|           	|
-|                          	|   	|       	|       	|           	|           	|
-|                         	|   	|       	|       	|           	|           	|
-|                            	|   	|       	|       	|           	|           	|
+| Add user on Routes model     	|   	| Corina      	|    2 hours   	|  ✔️          	|    2 hours   	|
+| Add routes on User Model      |   	| Corina      	|    2 hours  	|  ✔️          	|    2 hours   	|
+| Fix New Route mutation       	|   	| Corina      	|    1 hour   	|  ✔️         	|    1 hours   |
+| Thumbnails and display route 	|   	| Deb/Corina    |    5 hours   	|  ✔️         	|    5 hours   	|
 |                          	|   	|       	|       	|           	|           	|
 |                         	|   	|       	|       	|           	|           	|
 |                            	|   	|       	|       	|           	|           	|
