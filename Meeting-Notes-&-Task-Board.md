@@ -23,13 +23,18 @@
 | Thumbnails and display route 	|   	| Deb/Corina    | 5 hours   	| ✔️         	| 5 hours   	|
 | connect FE/BE newRoute        |   	| Deb/Corina    | 3 hours   	| ✔️         	| 4 hours   	|
 | Add püps to routes model      |   	| Corina      	| 2 hours     	| ✔️          	|           	|
+| Undead the footer links       |   	| Jesse      	| 1 hour     	| ✔️         	| 1 hour        |
 | Docker/Heroku              	|  	| Deb/Corina    | 10 weeks  	|           	|           	|
-| Display username on dashboard |   	| Jesse      	| 1 hour     	|           	|           	|
-| Undead the footer links       |   	| Jesse      	| 1 hour     	|           	|           	|
-| User show page (own routes)   |   	| Jesse      	| 6 hours      	|           	|           	|
-| Add püps++ to routes show     |   	|       	|       	|           	|           	|
+| Figure out current username   |   	| Deb/Corina    |       	|           	|           	|
+| Display username on dashboard |   	| Deb           |       	|           	|           	|
+| Explore page with filtering   |   	| Deb/Jesse     |       	|           	|           	|
+| User routes on dashboard      |   	| Corina        |         	|           	|           	|
+| Route distance on show page  	|   	| Corina        |       	|           	|           	|
+| Add püps++ to routes show     |   	| Jesse      	|       	|           	|           	|
+| Adjust route seeding püps #   |   	| Jesse      	|       	|           	|           	|
+| Route stats page              |   	| Jesse      	|       	|           	|           	|
+| Dashboard shows route count   |   	| Jesse      	|       	|           	|           	|
 | Session Error Handling        |       |               |               |               |               |
-| Route author info routes show |   	|       	|       	|           	|           	|
 |                         	|   	|       	|       	|           	|           	|
 |                            	|   	|       	|       	|           	|           	|
 |                          	|   	|       	|       	|           	|           	|
