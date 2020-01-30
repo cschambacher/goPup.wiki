@@ -32,8 +32,8 @@
 | Add püps++ to routes show     |   	| Jesse/Corina  | 2 hours      	|           	|           	|
 | Explore page with filtering   |   	| Deb/Jesse     | 4 hours      	|           	|           	|
 | Figure out current username   |   	| Deb/Corina    | 2 hours    	| ✔️           	| 3 hours     	|
-| Display username on dashboard |   	| Deb/Corina    | 1 mn      	| ✔️           	| 1 mn     	|
-| User routes on dashboard      |   	| Corina        |         	|           	|           	|
+| Display username on dashboard |   	| Deb/Corina    | 1 min      	| ✔️           	| 1 min     	|
+| User routes on dashboard      |   	| Deb           |         	|           	|           	|
 | Dashboard shows route count   |   	| Jesse      	|       	|           	|           	|
 | Session Error Handling        |       |               |               |               |               |
 |                         	|   	|       	|       	|           	|           	|
