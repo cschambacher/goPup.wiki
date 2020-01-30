@@ -33,8 +33,8 @@
 | Display username on dashboard |   	| Deb/Corina    | 1 min      	| ✔️           	| 1 min     	|
 | Docker/Heroku              	|  	| Deb/Corina    | 10 weeks  	|           	|           	|
 | Explore page with filtering   |   	| Deb/Jesse     | 4 hours      	|           	|           	|
-| User routes on dashboard      |   	| Deb           |         	|           	|           	|
-| Dashboard shows route count   |   	| Jesse      	|       	|           	|           	|
+| User routes on dashboard      |   	| Deb           |         	| ✔️         	|           	|
+| Dashboard shows route count   |   	| Jesse      	|       	|          	|           	|
 | Session Error Handling        |       |               |               |               |               |
 |                         	|   	|       	|       	|           	|           	|
 |                            	|   	|       	|       	|           	|           	|
