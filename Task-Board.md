@@ -34,8 +34,8 @@
 | User routes on dashboard      |   	| Deb/Jesse     | 3 hours       | ✔️         	| 3 hours    	|
 | Dashboard shows route count   |   	| Jesse      	| 5 min      	| ✔️        	| 5 min         |
 | Docker/Heroku              	|  	| Deb/Corina    | 10 weeks  	|           	|           	|
-| Explore page with filtering   |   	| Deb/Jesse     | 4 hours      	|           	|           	|
-| Session Error Handling        |       | Corina        |               | ✔️         	|           	|
+| Explore page with filtering   |   	| Deb/Jesse/C.  | 4 hours      	|           	|           	|
+| Session Error Handling        |       | Corina        | 1hour         | ✔️         	|  4 hours      |
 |                         	|   	|       	|       	|           	|           	|
 |                            	|   	|       	|       	|           	|           	|
 |                          	|   	|       	|       	|           	|           	|
